@@ -1,0 +1,3 @@
+James Gosling
+Class variable
+Currently calling object

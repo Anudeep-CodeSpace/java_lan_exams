@@ -1,0 +1,4 @@
+Who developed Java Programming Language?
+A static variable is also referred to as ____________.
+'this' keyword contains the address of ___________.
+OBJECT VARIABLE ALSO KNOWN AS____.
